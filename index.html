@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFCC28">
+    <meta name="description" content="SyrEx — a bright, modern postal and express delivery website concept. Explore mail, parcel and worldwide shipping services.">
+    
+    <title>SyrEx | A better way to deliver</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/all.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Zm0 0 9 5 9-5m-9 5v9"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v11H3V6Zm11 4h4l3 3v4h-7v-7Z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18m0-18c5 5 5 13 0 18"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-3 8-8 10-5-2-8-5-8-10V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+      <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 14h4v7H5c-1 0-2-1-2-2v-5Zm18 0h-4v7h2c1 0 2-1 2-2v-5Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.9"/><path d="m15.9 15.9 4.6 4.6"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7.8" r="4"/><path d="M4.3 21v-2.1c0-3.8 3.3-6 7.7-6s7.7 2.2 7.7 6V21H4.3Z"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2.5 4.2h2.6l2.1 10.3h11.6l2.3-7.6H5.7"/><circle cx="9" cy="19.2" r="1.4"/><circle cx="17.7" cy="19.2" r="1.4"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.6 5.4a5.3 5.3 0 0 0-7.5 0L12 6.5l-1.1-1.1a5.3 5.3 0 0 0-7.5 7.5L12 21l8.6-8.1a5.3 5.3 0 0 0 0-7.5Z"/></symbol>
+      <symbol id="i-zoom-plus" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="7.1"/><path d="M16 16l5 5M10.7 7.5v6.4m-3.2-3.2h6.4"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M15.2 21v-7.7h2.5l.4-3h-2.9V8.5c0-.9.3-1.5 1.6-1.5h1.5V4.4a20 20 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2H9.5v3h2.6V21h3.1Z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.9" r="1"/></symbol>
+      <symbol id="i-twitter" viewBox="0 0 24 24"><path d="M23.954 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.564-2.005.974-3.127 1.195a4.916 4.916 0 0 0-8.384 4.482A13.944 13.944 0 0 1 1.64 3.162a4.916 4.916 0 0 0 1.523 6.557 4.903 4.903 0 0 1-2.229-.616v.06a4.918 4.918 0 0 0 3.946 4.818 4.935 4.935 0 0 1-2.224.084 4.93 4.93 0 0 0 4.604 3.42 9.886 9.886 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.054 0 14-7.496 14-13.986 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.5 8.9h3.1v11.2H4.5zM6.1 3.7a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm4 5.2h3v1.5h.1a3.4 3.4 0 0 1 3-1.7c3.2 0 3.8 2.1 3.8 4.8v6.6h-3.1v-5.9c0-1.4 0-3.1-1.9-3.1s-2.1 1.5-2.1 3v6h-2.8V8.9Z"/></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.3" y="5.5" width="19.4" height="13" rx="4.1"/><path d="m10 9 5 3-5 3V9Z"/></symbol>
+    </svg>
+    <!-- Utility bar -->
+    <div class="utility-bar">
+      <div class="container clearfix">
+        <p class="utility-left"><span class="tiny-circle"></span> Make every delivery matter. <span class="utility-separator">|</span> Postal services, reimagined.</p>
+        <div class="utility-social" aria-label="Social media links">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg class="icon social-icon"><use href="#i-facebook"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg class="icon social-icon social-outline"><use href="#i-instagram"/></svg></a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter"><svg class="icon social-icon"><use href="#i-twitter"/></svg></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon social-icon"><use href="#i-linkedin"/></svg></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg class="icon social-icon social-outline"><use href="#i-youtube"/></svg></a>
+        </div>
+        <div class="utility-right"><a href="#why-us">Why SyrEx?</a><a href="#journal">Postal journal</a><a href="#contact">Help &amp; contact</a>
+        </div>
+      </div>
+    </div>
+    <!-- Main navigation -->
+    <header class="site-header" id="top">
+      <div class="container header-inner clearfix">
+        <a class="brand" href="#home" aria-label="SyrEx, home">
+          <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="mark-dot"></span></span>
+          <span class="brand-word">Syr<span>Ex</span><small>EXPRESS POST</small></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a class="nav-link nav-active" href="#home">Home</a>
+          <div class="nav-group">
+            <a class="nav-link" href="#services">Services <svg class="icon nav-chevron" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <div class="dropdown">
+              <span class="dropdown-kicker">POSTAL SERVICES</span>
+              <a href="#service-express"><svg class="icon"><use href="#i-truck"/></svg> Express delivery</a>
+              <a href="#service-domestic"><svg class="icon"><use href="#i-box"/></svg> Send a parcel</a>
+              <a href="#service-global"><svg class="icon"><use href="#i-globe"/></svg> International mail</a>
+              <a href="#service-business"><svg class="icon"><use href="#i-mail"/></svg> Business solutions</a>
+            </div>
+          </div>
+          <a class="nav-link" href="#solutions">Solutions</a>
+          <a class="nav-link" href="#why-us">Why SyrEx</a>
+          <div class="nav-group nav-group-discover">
+            <a class="nav-link" href="#journal" aria-haspopup="true">Discover <svg class="icon nav-chevron" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <div class="dropdown dropdown-mega">
+              <div class="dropdown-column">
+                <span class="dropdown-column-title">Pages</span>
+                <a href="#why-us">About SyrEx</a>
+                <a href="#promises">Our commitment</a>
+                <a href="#solutions">Postal solutions</a>
+                <a href="#contact">Contact us</a>
+              </div>
+              <div class="dropdown-column">
+                <span class="dropdown-column-title">Blog</span>
+                <a href="#journal">Postal journal</a>
+                <a href="#packing-article">Packing guide</a>
+                <a href="#routes-article">Delivery stories</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <div class="header-tools">
+          <div class="header-actions" aria-label="Quick actions">
+            <details class="header-action-menu header-search-menu">
+              <summary class="header-action" aria-label="Find a service" title="Find a service"><svg class="icon"><use href="#i-search"/></svg>
+              </summary>
+              <div class="action-dropdown">
+                <span class="action-kicker">EXPLORE SYREX</span>
+                <strong>Looking for something?</strong>
+                <p>Jump straight to the postal service you need.</p>
+                <a href="#service-express">Express delivery <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <a href="#service-global">International mail <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <a href="#services">All postal services <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </details>
+            <a class="header-action" href="#contact" aria-label="Customer support and account enquiries" title="Customer support"><svg class="icon"><use href="#i-user"/></svg></a>
+            <details class="header-action-menu header-parcel-menu">
+              <summary class="header-action" aria-label="Two postal shortcuts" title="Parcel shortcuts"><svg class="icon"><use href="#i-cart"/></svg><span class="header-counter">2</span>
+              </summary>
+              <div class="action-dropdown action-dropdown-parcels">
+                <span class="action-kicker">POSTAL SHORTCUTS</span>
+                <strong>Postal shortcuts</strong>
+                <p>Two quick links in this website demo.</p>
+                <a href="#services">Postal services <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <a href="#contact">Get in touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </details>
+          </div>
+          <details class="mobile-menu">
+            <summary aria-label="Open navigation"><svg class="icon"><use href="#i-menu"/></svg>
+            </summary>
+            <nav aria-label="Mobile navigation">
+              <a href="#home">Home</a><a href="#services">Postal services</a><a href="#solutions">More solutions</a>
+              <a href="#why-us">Why SyrEx</a><a href="#journal">Journal</a><a href="#promises">Our commitment</a><a href="#contact">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <!-- Announcement strip -->
+    <div class="announcement"><span class="announcement-symbol">✦</span> THE FUTURE OF POST IS ON ITS WAY <span class="announce-divider">—</span> <a href="#services">Explore SyrEx <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero-ornament hero-ornament-one">
+        </div>
+        <div class="hero-ornament hero-ornament-two">
+        </div>
+        <div class="container hero-layout clearfix">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> DELIVERING MORE THAN PARCELS</p>
+            <h1>Moving <em>more.</em><br>Delivering <span class="heading-highlight">better.</span>
+            </h1>
+            <p class="hero-description">From little notes to life-changing deliveries. A simpler, smarter postal experience that keeps you connected to what matters.</p>
+            <div class="hero-actions">
+              <a href="#services" class="button button-yellow">Explore our services <svg class="icon"><use href="#i-arrow-up"/></svg></a>
+              <a href="#why-us" class="button-text">Why choose SyrEx <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="hero-benefits">
+              <span><svg class="icon"><use href="#i-check"/></svg> Thoughtfully delivered</span>
+              <span><svg class="icon"><use href="#i-check"/></svg> Made for everyday life</span>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="hero-art-motion">
+              <img src="assets/hero-delivery.svg" alt="Illustration of a branded SyrEx yellow-and-white postal van delivering parcels">
+              <div class="floating-note"><span class="note-mark">✦</span> A brighter way to send.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Postal categories -->
+      <section class="category-section" id="categories">
+        <div class="container">
+          <div class="section-intro centered">
+            <span class="eyebrow section-eyebrow">A SERVICE FOR EVERY STORY</span>
+            <h2>What would you like to <i>send?</i>
+            </h2>
+            <p>Big or small, near or far. There's a SyrEx way to get it there.</p>
+          </div>
+          <div class="category-cards">
+            <a class="category-card category-blue" href="#service-business">
+              <span class="category-number">01 / MAIL</span><img src="assets/category-letter.svg" alt="Illustration of letters and an envelope"><span class="delivery-grid" aria-hidden="true"></span>
+              <span class="delivery-map" aria-hidden="true">
+                <svg class="delivery-route" viewBox="0 0 374 401" preserveAspectRatio="none">
+                  <path class="delivery-rail" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <path class="delivery-flow" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <circle class="delivery-point delivery-point-start" cx="45" cy="245" r="6"/>
+                  <circle class="delivery-point delivery-point-mid" cx="182" cy="79" r="4"/>
+                  <circle class="delivery-point delivery-point-end" cx="328" cy="248" r="7"/>
+                  <circle class="delivery-point-ring" cx="328" cy="248" r="15"/>
+                </svg>
+                <span class="delivery-rider"><svg class="icon"><use href="#i-mail"/></svg></span>
+                <span class="delivery-status"><span class="delivery-status-dot"></span> ON THE MOVE</span>
+              </span>
+              <span class="category-outline" aria-hidden="true"></span><span class="category-glint" aria-hidden="true"></span><span class="category-stamp" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up"/></svg></span>
+              <span class="category-caption"><strong>Letters &amp; documents</strong><span class="category-cta">Explore Now <svg class="icon"><use href="#i-arrow-up"/></svg></span></span>
+            </a>
+            <a class="category-card category-cream" href="#service-domestic">
+              <span class="category-number">02 / PARCELS</span><img src="assets/category-parcel.svg" alt="Illustration of safely packed postal parcels"><span class="delivery-grid" aria-hidden="true"></span>
+              <span class="delivery-map" aria-hidden="true">
+                <svg class="delivery-route" viewBox="0 0 374 401" preserveAspectRatio="none">
+                  <path class="delivery-rail" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <path class="delivery-flow" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <circle class="delivery-point delivery-point-start" cx="45" cy="245" r="6"/>
+                  <circle class="delivery-point delivery-point-mid" cx="182" cy="79" r="4"/>
+                  <circle class="delivery-point delivery-point-end" cx="328" cy="248" r="7"/>
+                  <circle class="delivery-point-ring" cx="328" cy="248" r="15"/>
+                </svg>
+                <span class="delivery-rider"><svg class="icon"><use href="#i-box"/></svg></span>
+                <span class="delivery-status"><span class="delivery-status-dot"></span> ON THE MOVE</span>
+              </span>
+              <span class="category-outline" aria-hidden="true"></span><span class="category-glint" aria-hidden="true"></span><span class="category-stamp" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up"/></svg></span>
+              <span class="category-caption"><strong>Parcels &amp; packages</strong><span class="category-cta">Explore Now <svg class="icon"><use href="#i-arrow-up"/></svg></span></span>
+            </a>
+            <a class="category-card category-sky" href="#service-global">
+              <span class="category-number">03 / GLOBAL</span><img src="assets/category-world.svg" alt="Illustration of international mail flying around the globe"><span class="delivery-grid" aria-hidden="true"></span>
+              <span class="delivery-map" aria-hidden="true">
+                <svg class="delivery-route" viewBox="0 0 374 401" preserveAspectRatio="none">
+                  <path class="delivery-rail" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <path class="delivery-flow" d="M45 245 C32 214 37 161 66 124 C93 90 136 79 182 79 C245 79 302 95 315 143 C329 181 333 218 328 248"/>
+                  <circle class="delivery-point delivery-point-start" cx="45" cy="245" r="6"/>
+                  <circle class="delivery-point delivery-point-mid" cx="182" cy="79" r="4"/>
+                  <circle class="delivery-point delivery-point-end" cx="328" cy="248" r="7"/>
+                  <circle class="delivery-point-ring" cx="328" cy="248" r="15"/>
+                </svg>
+                <span class="delivery-rider"><svg class="icon"><use href="#i-globe"/></svg></span>
+                <span class="delivery-status"><span class="delivery-status-dot"></span> ON THE MOVE</span>
+              </span>
+              <span class="category-outline" aria-hidden="true"></span><span class="category-glint" aria-hidden="true"></span><span class="category-stamp" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up"/></svg></span>
+              <span class="category-caption"><strong>International delivery</strong><span class="category-cta">Explore Now <svg class="icon"><use href="#i-arrow-up"/></svg></span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Popular services -->
+      <section class="popular-section" id="services">
+        <div class="container">
+          <div class="section-heading clearfix">
+            <div class="section-heading-copy"><span class="eyebrow section-eyebrow">THE SYREX COLLECTION</span>
+              <h2>Popular postal <i>services.</i>
+              </h2>
+              <p>Easy, dependable ways to keep things moving.</p>
+            </div><a class="section-link" href="#solutions">More ways to send <svg class="icon"><use href="#i-arrow-up"/></svg></a>
+          </div>
+          <div class="service-filter">
+            <input type="radio" name="service-filter" id="show-all" checked>
+            <input type="radio" name="service-filter" id="show-domestic">
+            <input type="radio" name="service-filter" id="show-international">
+            <input type="radio" name="service-filter" id="show-business">
+            <div class="filter-labels" aria-label="Filter services"><label for="show-all">All services</label><label for="show-domestic">Domestic</label><label for="show-international">International</label><label for="show-business">Business</label>
+            </div>
+            <div class="service-carousel-shell">
+              <a class="service-arrow service-arrow-left" href="#service-express" aria-label="Go to the first service">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+              <div class="service-cards">
+                <article class="service-card domestic business" id="service-express">
+                  <div class="service-image">
+                    <a class="service-flip" href="#contact" aria-label="Explore Express delivery">
+                      <span class="service-face service-front"><img src="assets/service-express.svg" alt="Illustration of an express delivery truck"></span>
+                      <span class="service-face service-back"><img src="assets/hero-delivery.svg" alt=""><span class="service-back-tag">READY FOR THE ROAD</span></span>
+                    </a>
+                    <span class="card-label">FAST &amp; EASY</span>
+                    <span class="service-flip-hint" aria-hidden="true">HOVER TO FLIP <svg class="icon"><use href="#i-arrow"/></svg></span>
+                    <div class="service-quickbar" aria-label="Quick links for Express delivery">
+                      <a href="#contact" aria-label="Explore Express delivery" title="Explore Express delivery"><svg class="icon"><use href="#i-box"/></svg></a>
+                      <a href="#why-us" aria-label="Why choose SyrEx" title="Why SyrEx"><svg class="icon"><use href="#i-shield"/></svg></a>
+                      <a href="#contact" aria-label="Contact SyrEx about Express delivery" title="Contact us"><svg class="icon"><use href="#i-search"/></svg></a>
+                    </div>
+                  </div>
+                  <div class="service-detail">
+                    <span class="service-type">DOMESTIC DELIVERY</span>
+                    <h3><a href="#contact">Express delivery</a>
+                    </h3>
+                    <p>For the things you can't wait to send.</p>
+                    <details class="service-more">
+                      <summary>Explore service <svg class="icon"><use href="#i-arrow"/></svg>
+                      </summary>
+                      <p>Explore how urgent local deliveries could be handled, with clear handoff steps and a visible journey from pickup to arrival.</p>
+                    </details>
+                  </div>
+                </article>
+                <article class="service-card domestic" id="service-domestic">
+                  <div class="service-image">
+                    <a class="service-flip" href="#solutions" aria-label="Explore Parcel delivery">
+                      <span class="service-face service-front"><img src="assets/service-domestic.svg" alt="Illustration of a parcel with a location marker"></span>
+                      <span class="service-face service-back"><img src="assets/journal-packing.svg" alt=""><span class="service-back-tag">PACKED WITH CARE</span></span>
+                    </a>
+                    <span class="card-label">MOST VERSATILE</span>
+                    <span class="service-flip-hint" aria-hidden="true">HOVER TO FLIP <svg class="icon"><use href="#i-arrow"/></svg></span>
+                    <div class="service-quickbar" aria-label="Quick links for Parcel delivery">
+                      <a href="#solutions" aria-label="Explore Parcel delivery" title="Explore Parcel delivery"><svg class="icon"><use href="#i-box"/></svg></a>
+                      <a href="#why-us" aria-label="Why choose SyrEx" title="Why SyrEx"><svg class="icon"><use href="#i-shield"/></svg></a>
+                      <a href="#contact" aria-label="Contact SyrEx about Parcel delivery" title="Contact us"><svg class="icon"><use href="#i-search"/></svg></a>
+                    </div>
+                  </div>
+                  <div class="service-detail">
+                    <span class="service-type">EVERYDAY POST</span>
+                    <h3><a href="#solutions">Parcel delivery</a>
+                    </h3>
+                    <p>Whatever the occasion, send it with care.</p>
+                    <details class="service-more">
+                      <summary>Explore service <svg class="icon"><use href="#i-arrow"/></svg>
+                      </summary>
+                      <p>From thoughtful packaging to everyday dispatch, choose a parcel size and see how a simple postal journey comes together.</p>
+                    </details>
+                  </div>
+                </article>
+                <article class="service-card international" id="service-global">
+                  <div class="service-image">
+                    <a class="service-flip" href="#solutions" aria-label="Explore Worldwide shipping">
+                      <span class="service-face service-front"><img src="assets/service-global.svg" alt="Illustration of a globe and a paper plane"></span>
+                      <span class="service-face service-back"><img src="assets/journal-route.svg" alt=""><span class="service-back-tag">ACROSS THE MAP</span></span>
+                    </a>
+                    <span class="card-label">BEYOND BORDERS</span>
+                    <span class="service-flip-hint" aria-hidden="true">HOVER TO FLIP <svg class="icon"><use href="#i-arrow"/></svg></span>
+                    <div class="service-quickbar" aria-label="Quick links for Worldwide shipping">
+                      <a href="#solutions" aria-label="Explore Worldwide shipping" title="Explore Worldwide shipping"><svg class="icon"><use href="#i-box"/></svg></a>
+                      <a href="#why-us" aria-label="Why choose SyrEx" title="Why SyrEx"><svg class="icon"><use href="#i-shield"/></svg></a>
+                      <a href="#contact" aria-label="Contact SyrEx about Worldwide shipping" title="Contact us"><svg class="icon"><use href="#i-search"/></svg></a>
+                    </div>
+                  </div>
+                  <div class="service-detail">
+                    <span class="service-type">INTERNATIONAL POST</span>
+                    <h3><a href="#solutions">Worldwide shipping</a>
+                    </h3>
+                    <p>Make distance feel a little smaller.</p>
+                    <details class="service-more">
+                      <summary>Explore service <svg class="icon"><use href="#i-arrow"/></svg>
+                      </summary>
+                      <p>International shipping can connect people across borders. Real destinations, transit times and rates require a live postal network.</p>
+                    </details>
+                  </div>
+                </article>
+                <article class="service-card business" id="service-business">
+                  <div class="service-image">
+                    <a class="service-flip" href="#solutions" aria-label="Explore Business post">
+                      <span class="service-face service-front"><img src="assets/service-business.svg" alt="Illustration of business documents and mail"></span>
+                      <span class="service-face service-back"><img src="assets/journal-post.svg" alt=""><span class="service-back-tag">MADE FOR BUSINESS</span></span>
+                    </a>
+                    <span class="card-label">MADE FOR WORK</span>
+                    <span class="service-flip-hint" aria-hidden="true">HOVER TO FLIP <svg class="icon"><use href="#i-arrow"/></svg></span>
+                    <div class="service-quickbar" aria-label="Quick links for Business post">
+                      <a href="#solutions" aria-label="Explore Business post" title="Explore Business post"><svg class="icon"><use href="#i-box"/></svg></a>
+                      <a href="#why-us" aria-label="Why choose SyrEx" title="Why SyrEx"><svg class="icon"><use href="#i-shield"/></svg></a>
+                      <a href="#contact" aria-label="Contact SyrEx about Business post" title="Contact us"><svg class="icon"><use href="#i-search"/></svg></a>
+                    </div>
+                  </div>
+                  <div class="service-detail">
+                    <span class="service-type">FOR YOUR BUSINESS</span>
+                    <h3><a href="#solutions">Business post</a>
+                    </h3>
+                    <p>Postal solutions that move with your team.</p>
+                    <details class="service-more">
+                      <summary>Explore service <svg class="icon"><use href="#i-arrow"/></svg>
+                      </summary>
+                      <p>A practical concept for everyday office mail, document dispatch and more organized business shipping workflows.</p>
+                    </details>
+                  </div>
+                </article>
+              </div>
+              <a class="service-arrow service-arrow-right" href="#service-business" aria-label="Go to the last service">
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our promise -->
+      <section class="testimonial-section" id="why-us" aria-label="SyrEx promise carousel">
+        <input class="testimonial-radio" type="radio" name="story-slide" id="story-slide-1" aria-label="First SyrEx promise" checked>
+        <input class="testimonial-radio" type="radio" name="story-slide" id="story-slide-2" aria-label="Second SyrEx promise">
+        <input class="testimonial-radio" type="radio" name="story-slide" id="story-slide-3" aria-label="Third SyrEx promise">
+        <div class="container testimonial-content">
+          <span class="eyebrow section-eyebrow">THE SYREX PROMISE</span>
+          <div class="testimonial-quote" aria-hidden="true">“</div>
+          <div class="testimonial-slides">
+            <div class="testimonial-slide testimonial-slide-1">
+              <h2>More than a delivery.<br><i>A little more connection.</i>
+              </h2>
+              <p>We believe every envelope holds a message, every parcel carries a story, and every delivery deserves a little extra care.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-author-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><span><strong>Made for people. Made to connect.</strong><small>THE SYREX WAY OF THINKING</small></span>
+              </div>
+            </div>
+            <div class="testimonial-slide testimonial-slide-2">
+              <h2>A little care.<br><i>Every step of the way.</i>
+              </h2>
+              <p>From the first seal to the final doorstep, thoughtful handling helps every parcel feel a little more personal.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-author-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span><span><strong>Thoughtfully handled, start to finish.</strong><small>OUR APPROACH TO EVERY PARCEL</small></span>
+              </div>
+            </div>
+            <div class="testimonial-slide testimonial-slide-3">
+              <h2>Far apart.<br><i>Still connected.</i>
+              </h2>
+              <p>Across neighborhoods and beyond borders, a simple note or parcel can help close the distance between people.</p>
+              <div class="testimonial-author">
+                <span class="testimonial-author-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span><span><strong>Bringing people a little closer.</strong><small>THE HEART OF SYREX POST</small></span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-dots" aria-label="Choose a promise">
+            <label for="story-slide-1" aria-label="Show first promise" title="Promise 1"></label>
+            <label for="story-slide-2" aria-label="Show second promise" title="Promise 2"></label>
+            <label for="story-slide-3" aria-label="Show third promise" title="Promise 3"></label>
+          </div>
+        </div>
+
+        <div class="testimonial-controls testimonial-controls-1">
+          <label class="testimonial-arrow testimonial-arrow-left" for="story-slide-3" title="Previous promise" aria-label="Previous promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></label>
+          <label class="testimonial-arrow testimonial-arrow-right" for="story-slide-2" title="Next promise" aria-label="Next promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></label>
+        </div>
+        <div class="testimonial-controls testimonial-controls-2">
+          <label class="testimonial-arrow testimonial-arrow-left" for="story-slide-1" title="Previous promise" aria-label="Previous promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></label>
+          <label class="testimonial-arrow testimonial-arrow-right" for="story-slide-3" title="Next promise" aria-label="Next promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></label>
+        </div>
+        <div class="testimonial-controls testimonial-controls-3">
+          <label class="testimonial-arrow testimonial-arrow-left" for="story-slide-2" title="Previous promise" aria-label="Previous promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></label>
+          <label class="testimonial-arrow testimonial-arrow-right" for="story-slide-1" title="Next promise" aria-label="Next promise"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></label>
+        </div>
+        <span class="testimonial-decoration testimonial-decoration-left" aria-hidden="true">✳</span>
+        <span class="testimonial-decoration testimonial-decoration-right" aria-hidden="true">✳</span>
+      </section>
+      <!-- Extra solutions -->
+      <section class="solutions-section" id="solutions">
+        <div class="container">
+          <div class="section-heading clearfix">
+            <div class="section-heading-copy">
+              <span class="eyebrow section-eyebrow">THOUGHTFUL EXTRAS</span>
+              <h2>A little more to <i>love.</i>
+              </h2>
+              <p>The helpful details that make sending feel simple.</p>
+            </div>
+            <a class="section-link" href="#promises">Why it matters <svg class="icon"><use href="#i-arrow-up"/></svg></a>
+          </div>
+          <div class="solution-cards">
+            <article class="solution-card">
+              <div class="solution-image">
+                <span class="solution-accent" aria-hidden="true"></span>
+                <img class="solution-main-image" src="assets/extra-documents.svg" alt="Secure documents protected with a lock">
+                <span class="solution-reveal" aria-hidden="true">
+                  <span class="solution-reveal-panel"><img src="assets/category-letter.svg" alt=""><span class="solution-reveal-label">DOCUMENT CARE</span></span></span><span class="solution-reveal-edge" aria-hidden="true"></span>
+                <a class="solution-image-link" href="#contact" aria-label="Explore secure documents"></a>
+                <div class="solution-actions" aria-label="Quick actions for secure documents">
+                  <a href="#contact" aria-label="Ask for document delivery" title="Ask for document delivery"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+                  <a href="#why-us" aria-label="Why choose SyrEx for secure documents" title="Why SyrEx"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></a>
+                  <a href="#journal" aria-label="Explore postal stories" title="Explore postal stories"><svg class="icon" aria-hidden="true"><use href="#i-zoom-plus"/></svg></a>
+                </div>
+              </div>
+              <span class="solution-tag">01 — PEACE OF MIND</span>
+              <h3><a href="#contact">Secure documents</a>
+              </h3>
+              <p>Because important things deserve extra care.</p>
+            </article>
+            <article class="solution-card">
+              <div class="solution-image">
+                <span class="solution-accent" aria-hidden="true"></span>
+                <img class="solution-main-image" src="assets/extra-packaging.svg" alt="Carefully prepared packing boxes">
+                <span class="solution-reveal" aria-hidden="true">
+                  <span class="solution-reveal-panel"><img src="assets/category-parcel.svg" alt=""><span class="solution-reveal-label">PACKED WITH CARE</span></span></span><span class="solution-reveal-edge" aria-hidden="true"></span>
+                <a class="solution-image-link" href="#journal" aria-label="Explore smart packaging"></a>
+                <div class="solution-actions" aria-label="Quick actions for smart packaging">
+                  <a href="#journal" aria-label="Explore packing guides" title="Explore packing guides"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+                  <a href="#why-us" aria-label="Why choose SyrEx for smart packaging" title="Why SyrEx"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></a>
+                  <a href="#packing-article" aria-label="Read packing tips" title="Read packing tips"><svg class="icon" aria-hidden="true"><use href="#i-zoom-plus"/></svg></a>
+                </div>
+              </div>
+              <span class="solution-tag">02 — PACKED WITH CARE</span>
+              <h3><a href="#journal">Smart packaging</a>
+              </h3>
+              <p>All the little things that keep parcels safe.</p>
+            </article>
+            <article class="solution-card">
+              <div class="solution-image">
+                <span class="solution-accent" aria-hidden="true"></span>
+                <img class="solution-main-image" src="assets/extra-returns.svg" alt="Parcel with easy returns arrows">
+                <span class="solution-reveal" aria-hidden="true">
+                  <span class="solution-reveal-panel"><img src="assets/journal-route.svg" alt=""><span class="solution-reveal-label">RETURN WITH EASE</span></span></span><span class="solution-reveal-edge" aria-hidden="true"></span>
+                <a class="solution-image-link" href="#contact" aria-label="Explore easy returns"></a>
+                <div class="solution-actions" aria-label="Quick actions for easy returns">
+                  <a href="#contact" aria-label="Ask about returns" title="Ask about returns"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+                  <a href="#why-us" aria-label="Why choose SyrEx for easy returns" title="Why SyrEx"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></a>
+                  <a href="#routes-article" aria-label="Explore the delivery journey" title="Explore the delivery journey"><svg class="icon" aria-hidden="true"><use href="#i-zoom-plus"/></svg></a>
+                </div>
+              </div>
+              <span class="solution-tag">03 — STRESS-FREE</span>
+              <h3><a href="#contact">Easy returns</a>
+              </h3>
+              <p>A more thoughtful way to send it back.</p>
+            </article>
+            <article class="solution-card">
+              <div class="solution-image">
+                <span class="solution-accent" aria-hidden="true"></span>
+                <img class="solution-main-image" src="assets/extra-pickup.svg" alt="Postal pickup point box">
+                <span class="solution-reveal" aria-hidden="true">
+                  <span class="solution-reveal-panel"><img src="assets/service-express.svg" alt=""><span class="solution-reveal-label">YOUR SCHEDULE</span></span></span><span class="solution-reveal-edge" aria-hidden="true"></span>
+                <a class="solution-image-link" href="#contact" aria-label="Explore flexible pickup"></a>
+                <div class="solution-actions" aria-label="Quick actions for flexible pickup">
+                  <a href="#contact" aria-label="Ask about pickup" title="Ask about pickup"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></a>
+                  <a href="#why-us" aria-label="Why choose SyrEx for flexible pickup" title="Why SyrEx"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></a>
+                  <a href="#services" aria-label="Browse delivery services" title="Browse delivery services"><svg class="icon" aria-hidden="true"><use href="#i-zoom-plus"/></svg></a>
+                </div>
+              </div>
+              <span class="solution-tag">04 — ON YOUR TERMS</span>
+              <h3><a href="#contact">Flexible pickup</a>
+              </h3>
+              <p>Make your postal routine work for you.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Postal journal -->
+      <section class="journal-section" id="journal">
+        <div class="container">
+          <div class="section-intro centered">
+            <span class="eyebrow section-eyebrow">A LITTLE POSTAL INSPIRATION</span>
+            <h2>From the SyrEx <i>journal.</i>
+            </h2>
+            <p>Ideas, guides and stories to make the journey easier.</p>
+          </div>
+          <div class="journal-cards">
+            <article class="journal-card" id="packing-article">
+              <div class="journal-visual">
+                <img src="assets/journal-packing.svg" alt="Illustration of a parcel prepared for safe shipping">
+              </div>
+              <div class="journal-content">
+                <span class="journal-category">Packing Guide</span>
+                <h3>Small packing habits that make a big difference.</h3>
+                <p>Thoughtful packaging is the first step toward a happier delivery.</p>
+                <details>
+                  <summary>Read the tips</summary>
+                  <p>Choose a sturdy box, cushion delicate items, seal every edge, and write the delivery details clearly. A few simple steps can help your parcel travel safely.</p>
+                </details>
+              </div>
+            </article>
+            <article class="journal-card" id="routes-article">
+              <div class="journal-visual">
+                <img src="assets/journal-route.svg" alt="Illustration of a delivery route on a map">
+              </div>
+              <div class="journal-content">
+                <span class="journal-category">Behind the Scenes</span>
+                <h3>The little journey behind every doorstep delivery.</h3>
+                <p>From sorting to the final mile, every movement has a purpose.</p>
+                <details>
+                  <summary>Read the story</summary>
+                  <p>A parcel typically moves through acceptance, sorting, transport, local distribution and final delivery. Clear handling at each stage helps keep that journey organized.</p>
+                </details>
+              </div>
+            </article>
+            <article class="journal-card">
+              <div class="journal-visual">
+                <img src="assets/journal-post.svg" alt="Illustration of a yellow postal mailbox">
+              </div>
+              <div class="journal-content">
+                <span class="journal-category">Postal Stories</span>
+                <h3>Why an old-fashioned letter still means so much.</h3>
+                <p>Sometimes the most meaningful messages arrive on paper.</p>
+                <details>
+                  <summary>Read the story</summary>
+                  <p>A handwritten note makes the ordinary feel personal. Whether it's a thank-you card or a warm hello, mail creates a tangible connection that can last for years.</p>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Service benefits -->
+      <section class="features-section" id="promises">
+        <div class="container features-row">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg class="icon feature-icon-out"><use href="#i-truck"/></svg><svg class="icon feature-icon-in"><use href="#i-truck"/></svg></span>
+            <h3>Made to move</h3>
+            <p>Simple ways to send, wherever life takes you.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg class="icon feature-icon-out"><use href="#i-shield"/></svg><svg class="icon feature-icon-in"><use href="#i-shield"/></svg></span>
+            <h3>Care comes first</h3>
+            <p>Thoughtful handling, from start to finish.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg class="icon feature-icon-out"><use href="#i-map"/></svg><svg class="icon feature-icon-in"><use href="#i-map"/></svg></span>
+            <h3>Stay connected</h3>
+            <p>Know what happens along the journey.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true"><svg class="icon feature-icon-out"><use href="#i-headphones"/></svg><svg class="icon feature-icon-in"><use href="#i-headphones"/></svg></span>
+            <h3>People-powered</h3>
+            <p>Support built around real everyday needs.</p>
+          </div>
+        </div>
+      </section>
+      <!-- Newsletter -->
+      <section class="newsletter-section" id="updates" aria-labelledby="newsletter-title">
+        <div class="container newsletter-inner clearfix">
+          <div class="newsletter-copy">
+            <span class="newsletter-eyebrow">NOTES FROM SYREX</span>
+            <h2 id="newsletter-title">Subscribe to <i>SyrEx.</i>
+            </h2>
+            <p>Postal tips, helpful guides and stories, straight to your inbox.</p>
+          </div>
+          <div class="newsletter-signup">
+            <div class="newsletter-form" role="group" aria-label="Newsletter signup preview">
+              <label class="newsletter-label" for="newsletter-email">Your email address</label>
+              <input id="newsletter-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" aria-describedby="newsletter-demo-note">
+              <button type="button" title="Demo only — mailing service not connected"><span class="newsletter-button-text">Subscribe</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+          <div class="newsletter-social" aria-label="Follow SyrEx on social media">
+            <span class="newsletter-social-label">FOLLOW ALONG</span>
+            <div class="newsletter-social-icons">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (platform page)" title="Facebook"><svg class="icon social-solid" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (platform page)" title="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (platform page)" title="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container footer-main clearfix">
+        <div class="footer-about">
+          <a class="brand footer-brand" href="#home" aria-label="SyrEx home">
+            <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="mark-dot"></span></span>
+            <span class="brand-word">Syr<span>Ex</span><small>EXPRESS POST</small></span>
+          </a>
+          <p>Making distance feel smaller, one thoughtful delivery at a time.</p>
+          <span class="footer-concept">POSTAL WEBSITE DESIGN CONCEPT</span>
+        </div>
+        <nav class="footer-links" aria-label="Our services">
+          <h3>Our services</h3>
+          <a href="#service-express">Express delivery</a>
+          <a href="#service-domestic">Parcel delivery</a>
+          <a href="#service-global">Worldwide shipping</a>
+          <a href="#service-business">Business post</a>
+        </nav>
+        <nav class="footer-links" aria-label="Postal guides">
+          <h3>Postal guides</h3>
+          <a href="#packing-article">Packing tips</a>
+          <a href="#routes-article">Delivery journey</a>
+          <a href="#journal">Postal stories</a>
+          <a href="#categories">What can I send?</a>
+        </nav>
+        <nav class="footer-links" aria-label="Discover SyrEx">
+          <h3>Discover SyrEx</h3>
+          <a href="#why-us">Our promise</a>
+          <a href="#solutions">Extra solutions</a>
+          <a href="#journal">Postal journal</a>
+          <a href="#promises">Why choose us</a>
+        </nav>
+        <nav class="footer-links" aria-label="Quick links">
+          <h3>Quick links</h3>
+          <a href="#contact">Help &amp; contact</a>
+          <a href="#services">All postal services</a>
+          <a href="#updates">Newsletter</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 SyrEx. All rights reserved. <span class="footer-bottom-divider">|</span> Website concept &amp; front-end demonstration <span class="footer-bottom-spark">✦</span> Made By YAZBEK</p>
+      </div>
+    </footer>
+  </body>
+</html>

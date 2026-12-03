@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 675" fill="none">
+<defs>
+ <linearGradient id="circle" x1="160" y1="80" x2="790" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF5C4"/><stop offset="1" stop-color="#FFE17B"/></linearGradient>
+ <linearGradient id="box" x1="350" y1="278" x2="570" y2="521" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9F0F8"/></linearGradient>
+ <linearGradient id="cab" x1="625" y1="317" x2="776" y2="513" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDF59"/><stop offset="1" stop-color="#F5BC00"/></linearGradient>
+ <linearGradient id="window" x1="630" y1="336" x2="735" y2="439" gradientUnits="userSpaceOnUse"><stop stop-color="#2D597A"/><stop offset="1" stop-color="#112D4B"/></linearGradient>
+ <linearGradient id="pack" x1="100" y1="410" x2="237" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#E7B77C"/><stop offset="1" stop-color="#C88B48"/></linearGradient>
+ <filter id="ground" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="17"/></filter>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="19" stdDeviation="16" flood-color="#11375B" flood-opacity=".14"/></filter>
+ <filter id="soft" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#183651" flood-opacity=".10"/></filter>
+</defs>
+<!-- large cheerful halo -->
+<circle cx="501" cy="324" r="274" fill="url(#circle)"/>
+<circle cx="501" cy="324" r="240" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="7 12" opacity=".74"/>
+<path d="M122 211 C160 129 242 91 327 110" stroke="#9CB4CA" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 14"/>
+<path d="M711 111 C781 130 821 181 844 250" stroke="#D29B12" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 13"/>
+<path d="M96 464 C73 409 84 340 142 288" stroke="#B8C9D9" stroke-width="3" stroke-dasharray="5 12"/>
+<!-- small graphic decorations -->
+<circle cx="151" cy="174" r="8" fill="#FFD130"/><circle cx="817" cy="287" r="8" fill="#FFD130"/>
+<path d="M818 102v23m-12-11h24" stroke="#F0B800" stroke-width="5" stroke-linecap="round"/>
+<path d="M227 67v17m-9-9h17" stroke="#A1B8CE" stroke-width="4" stroke-linecap="round"/>
+<path d="M139 579v15m-8-8h15" stroke="#F3BB08" stroke-width="4" stroke-linecap="round"/>
+<!-- postal station -->
+<g opacity=".7"><path d="M804 499V310" stroke="#9FB7C9" stroke-width="7" stroke-linecap="round"/><path d="M783 309H856L842 281H795L783 309Z" fill="#FFFFFF" stroke="#9FB7C9" stroke-width="3"/><rect x="824" y="323" width="24" height="47" rx="12" fill="#F8C922"/></g>
+<!-- floating badge top -->
+<g filter="url(#soft)"><rect x="80" y="130" width="209" height="91" rx="22" fill="#FFFFFF"/>
+<rect x="99" y="150" width="49" height="49" rx="15" fill="#FFF0B6"/>
+<path d="M111 161H136V184H111Z" stroke="#173451" stroke-width="3" stroke-linejoin="round"/>
+<path d="M111 164L123.5 174L136 164" stroke="#173451" stroke-width="3" stroke-linejoin="round"/>
+<text x="161" y="164" fill="#7C8C9B" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.4">POSTAL CARE</text>
+<text x="161" y="185" fill="#16314D" font-size="16" font-family="Arial,sans-serif" font-weight="700">Every mile</text>
+<text x="161" y="202" fill="#16314D" font-size="13" font-family="Arial,sans-serif">matters.</text></g>
+<!-- shadow underneath truck -->
+<ellipse cx="491" cy="538" rx="343" ry="27" fill="#1C3754" opacity=".19" filter="url(#ground)"/>
+<!-- rear truck box -->
+<g filter="url(#shadow)">
+ <path d="M181 281C181 265 194 252 210 252H592C608 252 620 265 620 281V489H181V281Z" fill="url(#box)" stroke="#1B3652" stroke-width="5"/>
+ <path d="M181 280C181 264 194 252 211 252H589" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+ <path d="M181 285H619" stroke="#D4E0E9" stroke-width="4"/>
+ <path d="M185 445H615V491H185V445Z" fill="#142D4C"/>
+ <path d="M185 436H610" stroke="#F7C322" stroke-width="14"/>
+ <rect x="211" y="315" width="105" height="6" rx="3" fill="#DAE4ED"/>
+ <rect x="211" y="332" width="69" height="6" rx="3" fill="#DAE4ED"/>
+ <rect x="296" y="340" width="70" height="62" rx="13" fill="#FFD033"/>
+ <path d="M309 356H353V386H309Z" fill="none" stroke="#173450" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M309 360L331 376L353 360" stroke="#173450" stroke-width="4" stroke-linejoin="round"/>
+ <text x="379" y="381" fill="#173450" font-size="54" font-family="Arial,sans-serif" font-weight="900" letter-spacing="-3">Syr</text>
+ <text x="467" y="381" fill="#E6A800" font-size="54" font-family="Arial,sans-serif" font-weight="900" letter-spacing="-3">Ex</text>
+ <text x="385" y="404" fill="#65798D" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3">EXPRESS POST</text>
+ <!-- front cabin -->
+ <path d="M618 320H686C706 320 717 329 728 345L786 416C796 430 801 440 801 455V486C801 494 794 499 787 499H618V320Z" fill="url(#cab)" stroke="#173450" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M637 341H684C694 341 704 348 711 358L757 418H637V341Z" fill="url(#window)" stroke="#173450" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M647 347L685 347L729 411L647 411Z" fill="#FFFFFF" opacity=".08"/>
+ <path d="M637 432H729" stroke="#E3A800" stroke-width="6" stroke-linecap="round"/>
+ <rect x="769" y="443" width="24" height="16" rx="5" fill="#FFFFFF"/>
+ <rect x="791" y="461" width="14" height="18" rx="5" fill="#E6A900"/>
+ <path d="M615 488H805" stroke="#173450" stroke-width="9" stroke-linecap="round"/>
+ <path d="M650 429V471" stroke="#C89400" stroke-width="3"/>
+ <rect x="661" y="447" width="32" height="7" rx="3" fill="#153452"/>
+ <!-- tires -->
+ <circle cx="294" cy="500" r="53" fill="#132D4A" stroke="#FFFFFF" stroke-width="7"/><circle cx="294" cy="500" r="31" fill="#60768D" stroke="#18344F" stroke-width="6"/><circle cx="294" cy="500" r="16" fill="#DDE7EE"/><circle cx="294" cy="500" r="6" fill="#93A9B9"/>
+ <circle cx="705" cy="500" r="53" fill="#132D4A" stroke="#FFFFFF" stroke-width="7"/><circle cx="705" cy="500" r="31" fill="#60768D" stroke="#18344F" stroke-width="6"/><circle cx="705" cy="500" r="16" fill="#DDE7EE"/><circle cx="705" cy="500" r="6" fill="#93A9B9"/>
+ <path d="M223 471H255M342 471H580" stroke="#F7CA32" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- package stack foreground -->
+<g filter="url(#soft)">
+ <path d="M93 459L157 433L217 455V538L155 561L93 538V459Z" fill="url(#pack)" stroke="#9C672F" stroke-width="3"/>
+ <path d="M93 459L155 480L217 455" stroke="#A36B31" stroke-width="3"/>
+ <path d="M155 480V560" stroke="#A36B31" stroke-width="3"/>
+ <path d="M130 446L194 468V487L130 465V446Z" fill="#F6D4A5"/>
+ <rect x="169" y="497" width="29" height="23" rx="4" fill="#F7E1B8"/>
+ <path d="M174 508H192M174 514H186" stroke="#B9844B" stroke-width="2"/>
+</g>
+<!-- small upward moving box -->
+<g filter="url(#soft)"><path d="M112 398L161 378L207 395L161 412L112 398Z" fill="#F5D69F"/><path d="M112 398L161 412V463L112 445V398Z" fill="#D5A15E"/><path d="M161 412L207 395V445L161 463V412Z" fill="#B98240"/><path d="M145 384L190 402L175 408L130 390Z" fill="#FFF0CF"/></g>
+<!-- floating status badge -->
+<g filter="url(#soft)"><rect x="622" y="152" width="236" height="108" rx="22" fill="#FFFFFF"/>
+<circle cx="656" cy="186" r="20" fill="#E6F6EB"/>
+<path d="M647 186L653 192L666 180" stroke="#23875A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="687" y="180" fill="#7990A3" font-size="12" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1">YOUR PARCEL</text>
+<text x="687" y="203" fill="#173450" font-size="18" font-family="Arial,sans-serif" font-weight="800">On its way!</text>
+<path d="M649 232H829" stroke="#E5EBF2" stroke-width="5" stroke-linecap="round"/>
+<path d="M649 232H766" stroke="#F9C821" stroke-width="5" stroke-linecap="round"/>
+<circle cx="648" cy="232" r="7" fill="#FFCE2E"/><circle cx="765" cy="232" r="7" fill="#FFCE2E"/><circle cx="829" cy="232" r="7" fill="#E4EBF3"/></g>
+<!-- small sparkles -->
+<path d="M841 398L847 416L865 422L847 428L841 445L834 428L817 422L834 416Z" fill="#F8CE46" opacity=".8"/>
+</svg>
